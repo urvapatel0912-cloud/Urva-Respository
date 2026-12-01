@@ -1,6 +1,3 @@
-from traceback import print_tb
-
-
 def list_sum(number):
     total = 0
     for num in number:
