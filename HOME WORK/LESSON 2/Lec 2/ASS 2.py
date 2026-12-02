@@ -15,11 +15,13 @@ class Car:
 
         self.current_speed = new_speed
 
+
 car = Car("ABC-123", 142)
 
 car.accelerate(30)
 car.accelerate(70)
 car.accelerate(50)
+print("Current speed:", car.current_speed, "km/h")
+
 car.accelerate(-200)
 print("Final speed:", car.current_speed, "km/h")
-print("Emergency brake!!")
