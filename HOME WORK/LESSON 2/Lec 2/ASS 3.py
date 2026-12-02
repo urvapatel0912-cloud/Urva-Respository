@@ -8,4 +8,4 @@ class Car:
 
 car = Car(travelled_distance=2000, current_speed=60)
 car.drive(1.5)
-print(car.travelled_distance)  # 2090.0
+print(car.travelled_distance)
