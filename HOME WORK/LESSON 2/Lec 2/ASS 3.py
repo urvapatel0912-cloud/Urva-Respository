@@ -19,9 +19,10 @@ class Car:
         self.travelled_distance += self.current_speed * hours
 
 
+
 car = Car("ABC-123", 142)
-car.travelled_distance = 2000
+car.travelled_distance = 200
 car.accelerate(60)
 
-car.drive(1.5)
+car.drive(4)
 print(f"Travelled distance: {car.travelled_distance} km")
